@@ -4,6 +4,25 @@
 
 _To Download Source File: Find the Branch With The Name of The Version You Want, or Download an Official Release from The Releases Page (Not all Versions are Official Releases)_
 
+## Goal of the Game
+
+Get as Many Jack O'Lanterns as You Can
+
+## Buildings
+
+* Farmer
+* Crate
+* Farm
+* Market
+* Grocery Store
+* Warehouse
+
+## Upgrades
+
+* Fertilizer
+* Genetically Modified Pumpkins
+* Clicker Upgrade
+* Pumpkin Upgrade
 
 
 
