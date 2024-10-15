@@ -31,5 +31,6 @@ Get as Many Jack O'Lanterns as You Can
 * I have Added a Game Select Screen Where You can Choose Either "Pumpkin Clicker" or "Halloween Quiz".
 
 ## Windows Edition (C3P Equivalent of Version 4)
+* Exported as A Windows Application.
 ## Android Edition (C3P Equivalent of Version 5)
-
+* Added Touch Support in The Construct Portion, Exported as a Signed APK.
