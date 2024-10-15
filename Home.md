@@ -2,7 +2,7 @@
 
 > Pumpkin Clicker is a Clicker Game Made Using **Construct 3** & **Idle Game Maker**
 
-_To Download Source File: Go to: [This Link](https://github.com/PaulGamerBoy101/Pumpkin-Clicker), Find the Branch With The Name of The Version You Want, or Download an Official Release from The Releases Page (Not all Versions are Official Releases)_
+_To Download The Game: Go to: [This Link](https://github.com/PaulGamerBoy101/Pumpkin-Clicker), Find the Branch With The Name of The Version You Want, or Download an Official Release from The Releases Page (Not all Versions are Official Releases)_
 
 ## Goal of the Game
 
