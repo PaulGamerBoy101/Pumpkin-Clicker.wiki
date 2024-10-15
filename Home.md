@@ -24,7 +24,7 @@ Get as Many Jack O'Lanterns as You Can
 * Clicker Upgrade
 * Pumpkin Upgrade
 
-#Other Versions
+# Other Versions
 
 ## Pumpkin Clicker PLUS (Pumpkin Clicker Version 4)
 
