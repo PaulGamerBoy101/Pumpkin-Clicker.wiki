@@ -24,7 +24,12 @@ Get as Many Jack O'Lanterns as You Can
 * Clicker Upgrade
 * Pumpkin Upgrade
 
-# Pumpkin Clicker PLUS (Pumpkin Clicker Version 4)
+#Other Versions
 
-* This Is The Final Version (at least I think/hope so), I have Added a Game Select Screen Where You can Choose Either "Pumpkin Clicker" or "Halloween Quiz".
+## Pumpkin Clicker PLUS (Pumpkin Clicker Version 4)
+
+* I have Added a Game Select Screen Where You can Choose Either "Pumpkin Clicker" or "Halloween Quiz".
+
+## Windows Edition (C3P Equivalent of Version 4)
+## Android Edition (C3P Equivalent of Version 5)
 
